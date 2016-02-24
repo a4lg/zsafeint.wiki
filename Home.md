@@ -2,7 +2,7 @@
 
 ## Summary
 
-ZSafeInt is going to be the safe C++ integer library in the world.
+ZSafeInt is going to be the safest C++ integer library in the world.
 
 This C++ library is in development and some internal information is available.
 
