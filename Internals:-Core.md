@@ -21,12 +21,6 @@ A special variable, `nmax` indicates `std::numeric_limits<T>::max()`.
 |`a / b`|`b != 0`|No|No|
 |`a % b`|`b != 0`|No|No|
 
-There are some alternative expressions.
-
-|Operation|Checker|Bounded|Binary|Remarks|
-|---------|-------|-------|------|-------|
-|`a + b`|`b <= T(~a)`|Yes|Yes|A cast is needed to to revert the integral promotion|
-
 ## On Signed Types
 
 In addition to `nmax`, `nmin` indicates `std::numeric_limits<T>::min()`.
