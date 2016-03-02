@@ -73,7 +73,7 @@ Column "Balance" indicates additional restriction to integer type characteristic
 |`a / b`|[E]||[NZ]|`true`|No|No|
 |`a / b`|[N]|[NN]|[N]|`true`|No|No|
 |`a / b`|[P]|[NP]|[N]|`true`|No|No|
-|`a / b`|[P]|[NN]|[N]|`nmae / -nmin < b || a + b < nmin * b`|Yes|No|
+|`a / b`|[P]|[NN]|[N]|`nmax / -nmin < b || a + b < nmin * b`|Yes|No|
 |`a % b`|||[NZ]|same as `a / b`|N/A|No|
 
 There are some alternative expressions.
